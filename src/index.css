@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-serif {
+    font-family: 'Instrument Serif', Georgia, Cambria, "Times New Roman", Times, serif;
+  }
+}
+

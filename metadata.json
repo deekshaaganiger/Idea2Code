@@ -1,0 +1,6 @@
+{
+  "name": "Idea2Code-Complete Software Project Assistant",
+  "description": "Expert Software Solution Architect & Project Blueprint Generator for Students and Engineers",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
